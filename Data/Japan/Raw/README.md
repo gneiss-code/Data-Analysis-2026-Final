@@ -1,1 +1,1 @@
-Place the raw Japan earthquake catalog CSV files in this folder.
+raw Japan earthquake catalog CSV
